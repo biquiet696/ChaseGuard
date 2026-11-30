@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="ChaseGuard" width="100%"></p>
+
 # ChaseGuard (mwfixes fork)
 
 Stability fixes and crash recovery for **Need for Speed: Most Wanted (2005), v1.3**, as one ASI plugin.
@@ -126,6 +128,7 @@ every push.
 | `tests/test_mwfixes.py` | every original byte of the mwfixes patches checked against `speed.exe`, the patched code decoded and its jump targets checked |
 | `original/` | mwfixes by GrimMaple, unchanged (C++, Visual Studio) |
 | `third_party/zydis/` | Zydis 4.1 instruction decoder (MIT) |
+| `assets/` | banner (`banner.html` is its source, rendered at 1920x1080) |
 
 ## Credits
 
